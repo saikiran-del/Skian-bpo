@@ -1,2 +1,0 @@
-# Skian-bpo
-Python course 
